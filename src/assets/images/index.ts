@@ -6,6 +6,9 @@ import HomePage from "./HomePage.jpg";
 import Profile from "./profile.webp";
 import Profile2 from "./profile2.webp";
 import Logo from "./logo.png";
+import Service1 from "./service1.webp";
+import Service2 from "./service2.webp";
+import Service3 from "./service3.webp";
 
 export default {
   HomePage,
@@ -16,4 +19,7 @@ export default {
   Profile,
   Profile2,
   Logo,
+  Service1,
+  Service2,
+  Service3
 };
