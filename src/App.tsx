@@ -360,7 +360,6 @@ function App() {
           <h1 className="mb-10 text-center text-5xl font-semibold text-gray-900 md:text-7xl">
             Get In Touch
           </h1>
-
           <div className="grid grid-cols-1 gap-10 md:grid-cols-2">
             {/* Contact Form */}
             <div className="flex flex-col">
@@ -378,7 +377,6 @@ function App() {
                     className="w-full rounded-2xl border border-gray-300 px-4 py-3 text-gray-900 transition focus:border-gray-900 focus:ring-2 focus:ring-gray-900 focus:outline-none"
                   />
                 </div>
-
                 <div>
                   <label className="mb-2 block text-lg font-medium text-gray-700">
                     Email*
@@ -389,7 +387,6 @@ function App() {
                     className="w-full rounded-2xl border border-gray-300 px-4 py-3 text-gray-900 transition focus:border-gray-900 focus:ring-2 focus:ring-gray-900 focus:outline-none"
                   />
                 </div>
-
                 <div>
                   <label className="mb-2 block text-lg font-medium text-gray-700">
                     Message
@@ -400,11 +397,9 @@ function App() {
                     className="w-full rounded-2xl border border-gray-300 px-4 py-3 text-gray-900 transition focus:border-gray-900 focus:ring-2 focus:ring-gray-900 focus:outline-none"
                   />
                 </div>
-
                 <button className="rounded-2xl bg-gray-900 px-8 py-3 text-lg font-medium text-white transition hover:bg-gray-700">
                   Send Message
                 </button>
-
                 <p className="text-sm text-gray-600">
                   This site is protected by reCAPTCHA and the Google{" "}
                   <a href="#" className="underline hover:text-gray-900">
@@ -418,14 +413,12 @@ function App() {
                 </p>
               </div>
             </div>
-
             {/* Contact Information */}
             <div className="flex flex-col gap-8">
               <div>
                 <h2 className="mb-6 text-3xl font-semibold text-gray-900">
                   Contact Information
                 </h2>
-
                 <div className="mb-6 flex flex-col gap-4">
                   <div className="flex items-start gap-3">
                     <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gray-900 text-white">
@@ -461,7 +454,6 @@ function App() {
                       </p>
                     </div>
                   </div>
-
                   <div className="flex items-start gap-3">
                     <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gray-900 text-white">
                       <svg
@@ -517,7 +509,6 @@ function App() {
                   </div>
                 </div>
               </div>
-
               {/* Action Buttons */}
               <div className="flex flex-col gap-3">
                 <button className="flex items-center justify-center gap-3 rounded-2xl bg-gray-900 px-6 py-3 text-lg font-medium text-white transition hover:bg-gray-700">
@@ -576,17 +567,19 @@ function App() {
         </div>
       </section>
 
-      <div>
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25757.184733900925!2d-115.99208789690934!3d36.199439427774706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c639760f7b12f3%3A0xa05207dd285dc73c!2sTHE%20RIDGE%20REALTY%20GROUP!5e0!3m2!1sen!2sph!4v1761240921432!5m2!1sen!2sph"
-          width={1000}
-          height={300}
-          style={{ border: 0 }}
-          allowFullScreen
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-        />
-      </div>
+      <section className="bg-gray-300 px-5">
+        <div className="bg-white w-full h-full rounded-3xl flex justify-center overflow-hidden">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25757.184733900925!2d-115.99208789690934!3d36.199439427774706!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c639760f7b12f3%3A0xa05207dd285dc73c!2sTHE%20RIDGE%20REALTY%20GROUP!5e0!3m2!1sen!2sph!4v1761240921432!5m2!1sen!2sph"
+            width={1900}
+            height={500}
+            style={{ border: 0 }}
+            allowFullScreen
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+          />
+        </div>
+      </section>
     </main>
   );
 }
